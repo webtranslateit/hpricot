@@ -17,7 +17,7 @@ jobs:
       matrix:
         # Currently maintained Ruby branches only. 3.2 reached EOL 2026-03-31.
         os: [ubuntu-latest, macos-latest]
-        ruby: ['3.3', '3.4', '4.0']
+        ruby: ['3.3', '3.4', '4.0', '4.1']
     steps:
       - uses: actions/checkout@v4
 
@@ -53,7 +53,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '4.0'
+          ruby-version: '4.1'
           bundler-cache: true
       - name: Assert 20 identical runs
         run: |
@@ -78,7 +78,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '4.0'
+          ruby-version: '4.1'
           bundler-cache: true
       - name: Round-trip every fixture
         run: |
